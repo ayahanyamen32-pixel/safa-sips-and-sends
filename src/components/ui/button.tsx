@@ -9,7 +9,12 @@ const buttonVariants = cva(
   {
     variants: {
       variant: {
-        default: "bg-primary text-primary-foreground shadow hover:bg-primary/90",
+        default: "bg-primary text-primary-foreground shadow-sm hover:bg-primary-hover",
+        add: "border border-primary/25 bg-secondary/60 text-primary hover:bg-secondary",
+        category:
+          "border border-border bg-card text-muted-foreground hover:bg-secondary hover:text-foreground",
+        selected: "border border-espresso bg-espresso text-on-espresso hover:bg-espresso/90",
+        whatsapp: "bg-whatsapp text-primary-foreground hover:bg-whatsapp/90",
         destructive: "bg-destructive text-destructive-foreground shadow-sm hover:bg-destructive/90",
         outline:
           "border border-input bg-background shadow-sm hover:bg-accent hover:text-accent-foreground",

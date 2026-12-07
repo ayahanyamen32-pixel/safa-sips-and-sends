@@ -1,4 +1,5 @@
 <!-- LOVABLE:BEGIN -->
+
 > [!IMPORTANT]
 > This project is connected to [Lovable](https://lovable.dev). Avoid rewriting
 > published git history — force pushing, or rebasing/amending/squashing commits
@@ -27,4 +28,12 @@ use the editor.
   `LOVABLE_API_KEY`. When Lovable does not provide one, users can bring their
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
+
 <!-- LOVABLE:END -->
+
+## Café implementation
+
+- Keep menu translations, customization prices, totals, and WhatsApp formatting in the browser-safe menu feature module so UI and tests share one source of truth.
+- Keep prototype orders in React session state and send only prefilled WhatsApp links; this avoids unintended persistence or order processing.
+- Generate table QR codes with qrcode.react and encode the current page URL plus the table query parameter so scanned cards select the right table.
+- Store food photography through asset pointer JSON files rather than committed image binaries to keep delivery lightweight.
